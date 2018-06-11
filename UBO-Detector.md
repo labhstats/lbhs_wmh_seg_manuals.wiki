@@ -9,6 +9,7 @@
 * More sensitive and correct.
 * Require T1 and T2 FLAIR.
 * No apparent way to omit the QC..?
+* Too detailed... or can produce too many unnecessary NIFTI files.
 * GZip compresses output.
 
 ## Proclaimed speed:
