@@ -5,6 +5,11 @@
 * Main documentation and installation guides found at: https://www.applied-statistics.de/LST_documentation.pdf
 * Download: https://www.applied-statistics.de/lst.html#LST_Download_content
 
+## Pros and cons:
+
+* Pro: Fast, easy to make work, require only T2_FLAIR and need "little" extra storage.
+* Con: Underestimates.
+
 ## Data handling:
 Requires only a T2_FLAIR image as input. Assume BIDS structure of images to simplify.
 * Suppose the input file name is: "t2_flair_3d.nii" (Yes, require unzipped NIFTI);
