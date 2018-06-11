@@ -7,6 +7,7 @@
 
 ## Pros and cons:
 * More sensitive and correct.
+* Has a nice "WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage. 
 * Time consuming without working "parfor" in MatLab, 0.5 hour per image.
 * Require T1 and T2 FLAIR.
 
@@ -14,10 +15,15 @@
 
 ## Issues and runs:
 
-### Issue 1: Parallell Computing Toolbox
+### Issue 1: Parallell Computing Toolbox not working properly (LOCAL error)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
-No idea yet how to fix, but it runs sequentially. Which is too slow for 1800 subjects.
 
-### Partially successful run 1:
+#### Overkill Fix to Issue 1: (on Debian and possibly other systems)
+1. Run the installer (same version as current build) with "sudo ./install" from terminal in install folder.
+2. Select all available products for installation and let the installer overwrite everything.
+3. Refresh (default) the "pathdef.m" file with respect to the clean install.
+4. Add the necessary SPM12 paths and CNS paths.
+
+### Partially successful run 1: (Affected by Issue 1)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
-Ran sequentially for 2 subjects, which took approx 1 hour.
+Ran sequentially for 2 subjects, standard settings, which took approx 1 hour.
