@@ -24,6 +24,8 @@ With specs: @Debian 9, K420, LST 2.0.15, SPM12, MATLAB R2017b academic licence.
 
 It may be an idea to omit the HTML reports!
 
+* Observed an increase in file space occupied by times 4, at least.
+
 ### Successful run 2:
 With specs: @Debian 9, K420, LST 2.0.15, SPM12, MATLAB R2017b academic licence.
 * Approx 
