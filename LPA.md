@@ -8,7 +8,7 @@
 ## Pros and cons:
 
 * Pro: Fast, easy to make work, require only T2_FLAIR and need "little" extra storage.
-* Con: Underestimates.
+* Con: Underestimates and no neat summarising reports in plain TEXT.
 
 ## Data handling:
 Requires only a T2_FLAIR image as input. Assume BIDS structure of images to simplify.
