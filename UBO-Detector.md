@@ -14,6 +14,7 @@
 * Flaunts an average time of 15min per image, Xeon 22 Core 2.20GHz.
 
 ## Data handling:
+* Create required data structure with: https://github.com/labhracorgi/mri_sort_filter_convert/blob/master/other/ubo_cns_copyfier_workspace.py
 * Has a nice "WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage further.
 * Has a WMH "Flairspace" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space. 
 
