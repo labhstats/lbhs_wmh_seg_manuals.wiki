@@ -14,7 +14,8 @@
 * Flaunts an average time of 15min per image, Xeon 22 Core 2.20GHz.
 
 ## Data handling:
-* Has a nice "WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage. 
+* Has a nice "WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage further.
+* Has a WMH "Flairspace" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space. 
 
 
 ## Issues and runs:
@@ -32,4 +33,10 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 Ran sequentially for 2 subjects, standard settings, which took approx 1 hour.
 
-###  run 2:
+### Failed run 2: (Post Fix 1)
+With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
+An error occurred when only selecting "Download to check locally"..? A lot of system calls that did not go through. Ended at kNN since it couldn't find a tissue from the segmentation process.
+
+### run 3:
+With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
+Still getting "Parallel loop" warning signs. But it is clearly running in parallel based on the output.
