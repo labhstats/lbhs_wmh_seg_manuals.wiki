@@ -37,15 +37,18 @@ Could be an issue with only selecting "Download" to check locally". Solution (to
 
 ### Partially successful run 1: (Affected by Issue 1)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
+
 Ran sequentially for 2 subjects, standard settings, which took approx 1 hour.
 
 ### Failed run 2: (Post Fix 1)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
+
 An error occurred when only selecting "Download to check locally"..? A lot of system calls that did not go through. Ended at kNN since it couldn't find a tissue from the segmentation process.
 Not clear what caused this, but a "semi" reset of the "pathdef.m" file were done.
 
 ### Successful run 3: (Post Issue 2)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
+
 Still getting "Parallel loop" warning signs. But it is clearly running in parallel based on the output.
 * 0.5 hours elapsed for 2 images.
 * Still 8 cores available throughout the process.
