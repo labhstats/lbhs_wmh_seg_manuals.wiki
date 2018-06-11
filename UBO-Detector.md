@@ -7,16 +7,18 @@
 
 ## Pros and cons:
 * More sensitive and correct.
-* Time consuming without working "parfor" in MatLab, 0.5 hour per image.
 * Require T1 and T2 FLAIR.
+* No apparent way to omit the QC..?
+* GZip compresses output.
 
 ## Proclaimed speed:
 * Flaunts an average time of 15min per image, Xeon 22 Core 2.20GHz.
+* With (Xeon 6 cores 12 threads 3.60GHz) we managed 0.5 for 2 images; which is almost similar.
 
 ## Data handling:
 * Create required data structure with: https://github.com/labhracorgi/mri_sort_filter_convert/blob/master/other/ubo_cns_copyfier_workspace.py
-* Has a nice "WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage further.
-* Has a WMH "Flairspace" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space. 
+* Has a nice "subjects/WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage further.
+* Has a  "ID_WMH_Flairspace.nii.gz" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space. 
 
 
 ## Issues and runs:
@@ -30,6 +32,9 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 3. Refresh (default) the "pathdef.m" file with respect to the clean install.
 4. Add the necessary SPM12 paths and CNS paths.
 
+### Issue 2:
+Could be an issue with only selecting "Download" to check locally". Solution (to potential problem) is obvious.
+
 ### Partially successful run 1: (Affected by Issue 1)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 Ran sequentially for 2 subjects, standard settings, which took approx 1 hour.
@@ -39,6 +44,8 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 An error occurred when only selecting "Download to check locally"..? A lot of system calls that did not go through. Ended at kNN since it couldn't find a tissue from the segmentation process.
 Not clear what caused this, but a "semi" reset of the "pathdef.m" file were done.
 
-### run 3:
+### Successful run 3: (Post Issue 2)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 Still getting "Parallel loop" warning signs. But it is clearly running in parallel based on the output.
+* 0.5 hours elapsed for 2 images.
+* Still 8 cores available throughout the process.
