@@ -7,7 +7,7 @@
 
 ## Pros and cons:
 
-* Pro: Fast, easy to make work, require only T2_FLAIR and need "little" extra storage.
+* Pro: Fast, easy to make work (read simple), require only T2_FLAIR and need "little" extra storage.
 * Con: Underestimates and no neat summarising reports in plain TEXT.
 
 ## Data handling:
