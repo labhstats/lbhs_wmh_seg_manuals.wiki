@@ -7,11 +7,15 @@
 
 ## Pros and cons:
 * More sensitive and correct.
-* Has a nice "WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage. 
 * Time consuming without working "parfor" in MatLab, 0.5 hour per image.
 * Require T1 and T2 FLAIR.
 
+## Proclaimed speed:
+* Flaunts an average time of 15min per image, Xeon 22 Core 2.20GHz.
+
 ## Data handling:
+* Has a nice "WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage. 
+
 
 ## Issues and runs:
 
@@ -27,3 +31,5 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 ### Partially successful run 1: (Affected by Issue 1)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 Ran sequentially for 2 subjects, standard settings, which took approx 1 hour.
+
+###  run 2:
