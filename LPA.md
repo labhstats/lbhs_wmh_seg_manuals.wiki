@@ -10,7 +10,9 @@ Requires only a T2_FLAIR image as input. Assume BIDS structure of images to simp
 * Suppose the input file name is: "t2_flair_3d.nii" (Yes, require unzipped NIFTI);
 * Then the output files are:
 1. Lesion map: "ples_lpa_mt2_flair_3d.nii";
-2. and resliced original image that align with Lesion map: "mt2_flair.3d.nii".
+2. and resliced original image that align with Lesion map: "mt2_flair.3d.nii". 
+
+It looks like the Lesion map does align with the original image (checked 1), but this is not guaranteed I suppose?
 
 ## Issues and runs:
 ### Issue 1: 
