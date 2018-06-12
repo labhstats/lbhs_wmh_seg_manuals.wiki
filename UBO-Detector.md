@@ -10,16 +10,16 @@
 * Require T1 and T2 FLAIR.
 * No apparent way to omit the QC..?
 * Too detailed... or can produce too many unnecessary NIFTI files.
-* GZip compresses output.
+* Output is Gzipped.
 
 ## Proclaimed speed:
 * Flaunts an average time of 15min per image, Xeon 22 Core 2.20GHz.
-* With (Xeon 6 cores 12 threads 3.60GHz) we managed 0.5 for 2 images; which is almost similar.
+* With (Xeon 6 cores 12 threads 3.60GHz) we managed 0.5hours for 2 images; which is almost similar on average; or double; depends on how it is defined I suppose?
 
 ## Data handling:
 * Create required data structure with: https://github.com/labhracorgi/mri_sort_filter_convert/blob/master/other/ubo_cns_copyfier_workspace.py
 * Has a nice "subjects/WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage further.
-* Has a  "ID_WMH_Flairspace.nii.gz" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space. 
+* Has a  "subjects/ID/mri/extractedWMH/ID_WMH_Flairspace.nii.gz" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space. 
 
 
 ## Issues and runs:
