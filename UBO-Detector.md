@@ -10,7 +10,7 @@
 * Require T1 and T2 FLAIR.
 * No apparent way to omit the QC..?
 * Too detailed... or can produce too many unnecessary NIFTI files.
-* Output is Gzipped.
+* Output is Gzipped, except some SPM12 computations/segments.
 
 ## Proclaimed speed:
 * Flaunts an average time of 15min per image, Xeon 22 Core 2.20GHz.
@@ -19,7 +19,8 @@
 ## Data handling:
 * Create required data structure with: https://github.com/labhracorgi/mri_sort_filter_convert/blob/master/other/ubo_cns_copyfier_workspace.py
 * Has a nice "subjects/WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage further.
-* Has a  "subjects/ID/mri/extractedWMH/ID_WMH_Flairspace.nii.gz" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space. 
+* Has a  "subjects/ID/mri/extractedWMH/ID_WMH_Flairspace.nii.gz" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space.
+* Has a "subjects/ID/stats/" folder with two text files that summarises Number of Clusters (NoC) ["ID_WMH_NoC.txt"] and volumes ["ID_WMH_vol.txt"]; supposedly ID specific. 
 
 
 ## Issues and runs:
@@ -45,7 +46,7 @@ Ran sequentially for 2 subjects, standard settings, which took approx 1 hour.
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 
 An error occurred when only selecting "Download to check locally"..? A lot of system calls that did not go through. Ended at kNN since it couldn't find a tissue from the segmentation process.
-Not clear what caused this, but a "semi" reset of the "pathdef.m" file were done.
+Not clear what caused this, but a "semi" reset of the "pathdef.m" file were done just in case.
 
 ### Successful run 3: (Post Issue 2)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
