@@ -43,3 +43,8 @@ It was a good idea to omit the HTML reports.
 
 * Observed data multiplication by 6 times, tops. (Ref: Our uncompressed T2_FLAIR files take up 23.1MB)
 * Not a 100% confident the scaling is true.
+
+### Successful run 3: (Without GUI)
+With specs: @Debian 9, K420, LST 2.0.15, SPM12, MATLAB R2017b academic licence.
+* Running sequentially still.
+* An increase in speed at approx 5-15sec per image!
