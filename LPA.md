@@ -47,4 +47,4 @@ It was a good idea to omit the HTML reports.
 ### Successful run 3: (Without GUI)
 With specs: @Debian 9, K420, LST 2.0.15, SPM12, MATLAB R2017b academic licence.
 * Running sequentially still for our 2 test images.
-* An increase in speed at approx 5-15sec per image! Effectively translating to approx 5-15% decrease in computation time! Which is huge for many images.
+* An increase in speed at approx 5-15sec per image! Effectively translating to approx 5-15% decrease in computation time! Which is huge for many images. (Although, the way it is implemented in the script may not be optimal and slight overhead could be unaccounted for.)
