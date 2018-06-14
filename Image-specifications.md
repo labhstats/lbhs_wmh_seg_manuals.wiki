@@ -6,4 +6,5 @@ For future/external references we state the modality/series specification.
 * Echo time: 0.388
 * Inversion time: 1.8
 * Repetition time: 5
+
 (Not complete...)
