@@ -8,7 +8,7 @@
 ## Pros and cons:
 
 * Pro: Fast, easy to make work (read simple), require only T2_FLAIR and need "little" extra storage.
-* Con: Underestimates and no neat summarising reports in plain TEXT.
+* Con: Underestimates and no neat summarising reports in plain TEXT. Though this can be handled by an "extract" function in the LST toolbox.
 
 ## Data handling:
 Requires only a T2_FLAIR image as input. Assume BIDS structure of images to simplify.
