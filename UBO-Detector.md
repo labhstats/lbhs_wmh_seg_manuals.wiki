@@ -25,6 +25,9 @@
 
 ## Issues and runs:
 
+### General CNS (and UBO detector) issue with Debian 9:
+The FSL 5.0 package may not be installed "correctly" or how it has been in previous Debian and other Linux distros. As such some functions that opens files or tries to write locally may not function properly. A clear example that has been observed is FSLView (http://neuro.debian.net/pkgs/fslview.html), that for some reason just does not work.
+
 ### Issue 1: Parallell Computing Toolbox not working properly (LOCAL error)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 
