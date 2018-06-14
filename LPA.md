@@ -19,6 +19,8 @@ Requires only a T2_FLAIR image as input. Assume BIDS structure of images to simp
 
 It looks like the Lesion map does align with the original image (checked 1), but this is not guaranteed I suppose?
 
+The lesion maps are to be used as input in the post processing algorithms to extract the total lesion volume (TLV) and number of clusters (N/NoC), and create binary lesion maps.
+
 ## Issues and runs:
 ### Issue 1: 
 With specs: @Debian 9, K420, LST 2.0.15, SPM12, MATLAB R2017b academic licence.
