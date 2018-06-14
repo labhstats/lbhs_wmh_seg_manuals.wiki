@@ -4,6 +4,7 @@
 * Homepage: https://www.applied-statistics.de/lst.html
 * Main documentation and installation guides found at: https://www.applied-statistics.de/LST_documentation.pdf
 * Download: https://www.applied-statistics.de/lst.html#LST_Download_content
+* LPA implementation details (Section 6.1): http://nbn-resolving.de/urn:nbn:de:bvb:19-203731 or https://edoc.ub.uni-muenchen.de/20373/1/Schmidt_Paul.pdf 
 
 ## Pros and cons:
 
