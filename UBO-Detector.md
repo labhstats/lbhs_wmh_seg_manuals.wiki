@@ -28,17 +28,17 @@
 ### General CNS (and UBO detector) issue with Debian 9:
 The FSL 5.0 package may not be installed "correctly" or how it has been in previous Debian and other Linux distros. As such some functions that opens files or tries to write locally may not function properly. A clear example that has been observed is FSLView (http://neuro.debian.net/pkgs/fslview.html), that for some reason just does not work.
 
-### Recurrent warning:
+### Recurrent MatLab/CNS warning:
 _Warning: File: WMHextraction_preprocessing_Step4.m Line: 56 Column: 70_
 _The temporary variable flowMap will be cleared at the beginning of each iteration of the parfor loop._
 _Any value assigned to it before the loop will be lost.  If flowMap is used before it is assigned in the parfor loop, a runtime_
 _error will occur._
-_See Parallel for Loops in MATLAB, "Temporary Variables". _
-_*  In UBO_Detector>WMHextraction_main_noQCstops (line 3178)_
-_*  In UBO_Detector>extractWithoutStops_Callback (line 650)_
-_*  In gui_mainfcn (line 95)_
-_*  In UBO_Detector (line 42)_
-_*  In matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)UBO_Detector('extractWithoutStops_Callback',hObject,eventdata,guidata(hObject)) _
+_See Parallel for Loops in MATLAB, "Temporary Variables"._
+*  _In UBO_Detector>WMHextraction_main_noQCstops (line 3178)_
+*  _In UBO_Detector>extractWithoutStops_Callback (line 650)_
+*  _In gui_mainfcn (line 95)_
+*  _In UBO_Detector (line 42)_
+*  _In matlab.graphics.internal.figfile.FigFile/read>@(hObject,eventdata)UBO_Detector('extractWithoutStops_Callback',hObject,eventdata,guidata(hObject))_
 
 
 ### Issue 1: Parallell Computing Toolbox not working properly (LOCAL error)
