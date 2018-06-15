@@ -76,4 +76,5 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 
 Suppressed QC1, 2 and 3 in code. Did not find "final_native" script.
 And only those remained suppressed, while the "final_native" popped up... Need to find that.
+Suppressing "CNSP_webViewSlices_overlay" in the 3 QC matlab files completely removed QC, so instead try to suppress "web()" function in "CNSP_webViewSlices_overlay" itself for "display_online" option in UBO.
 
