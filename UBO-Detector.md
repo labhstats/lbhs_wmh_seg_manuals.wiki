@@ -58,7 +58,7 @@ Still getting "Parallel loop" warning signs. But it is clearly running in parall
 * 0.5 hours elapsed for 2 images.
 * Still 8 cores available throughout the process.
 
-###Successful run 4: 
+### Successful run 4: 
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 
 Suppressed QC1, 2 and 3 in code. Did not find "final_native" script.
