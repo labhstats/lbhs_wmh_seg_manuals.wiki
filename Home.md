@@ -6,3 +6,5 @@ https://github.com/labhracorgi/lbhs_wmh_seg_manuals/wiki/LPA
 
 UBO page: https://github.com/labhracorgi/lbhs_wmh_seg_manuals/wiki/UBO-Detector
 
+Evaluation code:
+- https://github.com/hjkuijf/wmhchallenge/blob/master/evaluation.py
