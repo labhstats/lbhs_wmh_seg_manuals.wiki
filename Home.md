@@ -6,5 +6,5 @@ https://github.com/labhracorgi/lbhs_wmh_seg_manuals/wiki/LPA
 
 UBO page: https://github.com/labhracorgi/lbhs_wmh_seg_manuals/wiki/UBO-Detector
 
-Evaluation code:
+Segmentation evaluation code from MICCAI 2017 WMH challenge repository:
 - https://github.com/hjkuijf/wmhchallenge/blob/master/evaluation.py
