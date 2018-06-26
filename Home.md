@@ -1,4 +1,4 @@
-Creation of NIFTI procedure:
+Creation of "_NIFTI files to segment_" procedure:
 https://github.com/labhracorgi/mri_sort_filter_convert
 
 LPA page:
