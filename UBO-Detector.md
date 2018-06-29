@@ -92,3 +92,10 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 Still 6-8 cores free. Time spent calculating was: 0.64 hours.
 
 It seems like the algorithm is prioritising finishing segmentations before calculating other files and summaries. Which should be taken into consideration, but also should not have an effect on the result.
+
+### Successful run 7: 4 cases with large amounts of WMH and reduced threshold to 0.05
+With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
+
+Time spent calculating was: 0.64 hours.
+
+Discovered that the settings are not strictly "linear" or independent from each other. (i.e. the FLAIRSPACE MASK did not cover the same as 0.70 although it did cover more, apparently.)
