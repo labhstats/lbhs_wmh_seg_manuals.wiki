@@ -51,3 +51,11 @@ It was a good idea to omit the HTML reports.
 With specs: @Debian 9, K420, LST 2.0.15, SPM12, MATLAB R2017b academic licence.
 * Running sequentially still for our 2 test images.
 * An increase in speed at approx 5-15sec per image! Effectively translating to approx 5-15% decrease in computation time! Which is huge for many images. (Although, the way it is implemented in the script may not be optimal and slight overhead could be unaccounted for.)
+
+### Successful run 4: 4 cases with lots of WMH
+With specs: @Debian 9, K420, LST 2.0.15, SPM12, MATLAB R2017b academic licence.
+
+Appears to do well. Perhaps better than UBO per standard settings. Except for some spots that are in close to GM.
+
+Storage increased from 185MB used to 717MB. This implies an increase in space used by 4 times; take into account that nothing further from a probability WMH map has been calculated in terms of progression; and no summarising csv either. 
+
