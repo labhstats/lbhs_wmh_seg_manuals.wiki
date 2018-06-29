@@ -99,3 +99,5 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 Time spent calculating was: 0.64 hours.
 
 Discovered that the settings are not strictly "linear" or independent from each other. (i.e. the FLAIRSPACE MASK did not cover the same as 0.70 although it did cover more, apparently.)
+
+4 subjects of 391MB -> 2700MB of space used. Approximately 7 times more space used.
