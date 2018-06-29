@@ -83,7 +83,7 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 
 No web-viewers popped up and QCs are still produced for posteriority. Great.
 
-### run 6: 4 cases with large amounts of WMH
+### Successful run 6: 4 cases with large amounts of WMH
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 
 Still 6-8 cores free. Time spent calculating was: 0.64 hours.
