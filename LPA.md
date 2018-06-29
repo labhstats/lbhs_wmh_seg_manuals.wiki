@@ -8,7 +8,7 @@
 
 ## Pros and cons:
 
-* Pro: Fast, easy to make work (read simple), require only T2_FLAIR and need "little" extra storage.
+* Pro: Fast, easy to make work (read simple), require only T2_FLAIR and need "little" extra storage. The returned probability mask aligns with the original T2_FLAIR image.
 * Con: Underestimates and no neat summarising reports in plain TEXT/CSV. Though this can be handled by an "extract" function in the LST toolbox.
 
 ## Data handling:
