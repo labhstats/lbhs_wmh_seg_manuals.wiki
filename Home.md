@@ -1,6 +1,8 @@
 Creation of "_NIFTI files to segment_" procedure:
 https://github.com/labhracorgi/mri_sort_filter_convert
 
+All of these algorithms are prone to missing WMHs close to GM because of a threshold to distinguish them from GM.
+
 LPA page:
 https://github.com/labhracorgi/lbhs_wmh_seg_manuals/wiki/LPA
 
