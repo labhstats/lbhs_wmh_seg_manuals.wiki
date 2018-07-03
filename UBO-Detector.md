@@ -54,7 +54,7 @@ With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
 Could be an issue with only selecting "Download" to check locally". Solution (to potential problem) is obvious.
 
 ### Issue 3: NOT FIXED
-**The returned FLAIRSPACE WMH masks DO NOT align (world matrix) with the original T2_FLAIR IMAGE!**
+**The returned FLAIRSPACE WMH masks DO NOT align (world matrix) with the original T2_FLAIR IMAGE!** It is a slight difference from original T2 FLAIR image, but it has to be corrected by some software. Our proposing solution will be in the form of a MeVisLab script.
 
 ### Partially successful run 1: (Affected by Issue 1)
 With specs: Debian 9, K420, MatLab R2017b, SPM12, CNS 2.0.1
