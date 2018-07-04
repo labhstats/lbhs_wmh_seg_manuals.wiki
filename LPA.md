@@ -10,6 +10,7 @@
 
 * Pro: Fast, easy to make work (read simple), require only T2_FLAIR and need "little" extra storage. The returned probability mask aligns with the original T2_FLAIR image.
 * Con: Underestimates and no neat summarising reports in plain TEXT/CSV. Though this can be handled by an "extract" function in the LST toolbox.
+* Have to re-estimate WMH volume outside of LST since they are apparently wrong??
 
 ## Data handling:
 Requires only a T2_FLAIR image as input. Assume BIDS structure of images to simplify.
