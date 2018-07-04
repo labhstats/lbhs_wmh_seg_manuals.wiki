@@ -11,6 +11,8 @@
 * No apparent way to omit the QC..?
 * Too detailed... or can produce too many unnecessary NIFTI files.
 * Output is Gzipped, except some SPM12 computations/segments.
+* Have to fix World Matrix.
+* Have to re-estimate volume in FLAIRSPACE! (as it is only done in DARTEL??)
 
 ## Proclaimed speed:
 * Flaunts an average time of 15min per image, Xeon 22 Core 2.20GHz.
