@@ -19,7 +19,7 @@
 * With (Xeon 6 cores 12 threads 3.60GHz) we managed 0.5hours for 2 images; which is almost similar on average; or double; depends on how it is defined I suppose?
 
 ## Data handling:
-* Create required data structure with: https://github.com/labhracorgi/mri_sort_filter_convert/blob/master/other/ubo_cns_copyfier_workspace.py
+* Create required data structure with: https://github.com/labhstats/mri_sort_filter_convert/blob/master/other/ubo_cns_copyfier_workspace.py
 * Has a nice "subjects/WMH_spreadsheet.txt" file (i.e. csv/dataframe file) ensuring easy usage further.
 * Has a  "subjects/ID/mri/extractedWMH/ID_WMH_Flairspace.nii.gz" NIFTI file that can be overlaid old file without problem, i.e. not in DARTEL space.
 * Has a "subjects/ID/stats/" folder with two text files that summarises Number of Clusters (NoC) ["ID_WMH_NoC.txt"] and volumes ["ID_WMH_vol.txt"]; supposedly ID specific. 
