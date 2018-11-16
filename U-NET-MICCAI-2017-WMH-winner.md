@@ -12,7 +12,7 @@
 # Comments:
 
 ## Run time:
-For our current setup (as specified elsewhere in this Git) the run time was on average less than reported; as expected.
+For our current setup (as specified elsewhere in this Git) the run time was on average less than reported; as expected (50-60s).
 
 ## HDF5 (.h5) data format:
 Since the data was in this format it was sufficient to simply load the first part of the weights; found at their Git in the form as 3 parts of 300MB downloadable from Google Drive.
